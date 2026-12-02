@@ -59,3 +59,12 @@ Changed-file SHA256 (audit excluded from self-hash):
 - `scripts/check-consumer-browser.mjs`: `723e27d3a568ea74931e77f1154a2214c6b8db925b702cb87642d90db793ae18`
 - `demo-05-professional/index.html`: `3f088265b0bebd768cf66bc3ca073744fff7da931a0dfc150a8d68d6b31fb631`
 - `demo-05-professional/styles.css`: `022ccf8185b699e64a78649f66124a8d67ad6cbe0fdc8be3623867f86db3f493`
+
+
+## CONSUMER-PUBLISH-20261201-CI-PLAN — 2026-12-02T00:28:57.5466041Z — Codex
+
+Plan revision before repair: initial hosted Validate demos runs 46779073381 and 46779064375 failed during setup-python, before application checks. ubuntu-latest selected Ubuntu 26.04, which has no configured Python 3.12.10 binary. Pin only the existing job runner to ubuntu-24.04; preserve Python 3.12.10, Node 24.20.0, Bun 1.3.5 and every existing test. Rerun source/workflow validation, commit/push and require all final-head CI before merge. Existing app bytes and passing local browser evidence remain unchanged. Failed hosted logs are retained in the private publication receipt.
+
+CONSUMER-PUBLISH-20261201-READINESS-PLAN — 2026-12-02T00:30:43.6205864Z — Codex: focused Linux WebKit scan 46779073573 captured Farid mid-entrance at opacity 0.8553, measuring 4.4:1. Add an explicit wait for the existing PLMotion settled signal and all member opacity values of 1 before the populated-state scan; preserve normal animation, reduced-motion checks and strict contrast acceptance. This checks settled states, not transient animation contrast. No runtime styles or thresholds change. Rerun all three local engines and the original-source negative fixture, then require final-head hosted acceptance. The failure and raw scans remain retained.
+
+CONSUMER-PUBLISH-20261201-CI-RESULT — 2026-12-02T00:32:19.6795765Z — Codex: Ubuntu 24.04 runner pin and explicit settled-motion readiness implemented. Source/syntax validation and all 36 local task/layout checks with nine strict scans pass in three engines; original-source negative fixture still rejects all three expected Community checks. No animation is disabled and no contrast threshold or incomplete rule is waived. Earlier whitespace-only audit check failure corrected before staging. Hosted final-head rerun pending. Workflow SHA256: d75983a4764997363e73dd642f498c5868605a71429c73199b0473da88c0a004. Acceptance runner SHA256: d8b700c8e9a10316c9c412f4236e616998ec3763167da59fc74cb4d6acaa7494.
