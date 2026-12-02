@@ -320,13 +320,12 @@ a { color: var(--accent); }
 
 /* Monogram + tally turn a name into a record. */
 .member-card { position: relative; padding-left: 62px; }
-.member-card::before {
-  content: attr(data-initial);
+.member-avatar {
   position: absolute; left: 16px; top: 16px;
   width: 32px; height: 32px;
   display: grid; place-items: center;
   border-radius: 8px;
-  background: var(--accent-dim); color: var(--accent);
+  background: var(--accent-dim); color: var(--ink);
   font-family: var(--mono); font-size: 13px; font-weight: 700;
 }
 .member-activity {
