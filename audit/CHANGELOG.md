@@ -29,3 +29,33 @@ User: Check all demos for misses like the Move to album wrap. Plan: Four compres
 
 ## DEMO-LAYOUT-RESULT — 2026-11-06T18:09:34.867Z — Codex
 Plan DEMO-LAYOUT-PLAN completed. Short controls remain intact, whole groups reflow, narrow figures/labels have readable space. Files and hashes: audit/layout-review-20261106.json. Hosted layout/screenshots verified; existing affected tests and community source checks pass. Existing records unchanged. No domain or persistence changes. Root review records publisher CRM projection correction, exact receipts and viewport limitations.
+
+## CONSUMER-A11Y-20261201-PLAN — 2026-12-01T22:55:00.256Z — Codex
+
+User request: fix accessibility findings in seven consumer apps, rerun affected tests and update the excluded verification inventory/report. Scope: exact previously tested local variants; no deployment, records migration, release or external submission. Preserve existing unstaged/staged changes and historical failure evidence. Fix Photo Album visible-label/native-name relationships, Community status grouping semantics and ATS muted text/list rendering. Extend the design-system shared paint resolver to native href-bearing pl-button anchors using the same measured paint contract, with active-link, bad-contrast and unsupported-paint negative regressions; never waive incomplete findings. Verify seven apps in three engines at six widths with raw/review scans, keyboard and normal/hover/pressed/focus checks, affected Node/source tests and actual screenshot inspection. Rebuild/retest the changed design-system scan policy. Native/device/AT/live scope remains explicit. Delivery-process applicability: P02-P05, E01-E03, R01-R04, D02-D03; hosted privacy/writes, releases and offline/game outcomes are not changed.
+App: community. Verification pending.
+
+- Expanded review (2026-12-01T23:09:03.144Z): Expanded directory checks exposed pseudo-element monograms as unresolved ancestor paint. Render the existing initials as separate decorative DOM spans, preserve member names, and use the existing high-contrast ink token on their accent-dim surfaces. Retain the all-findings-fail policy. Verification pending.
+
+- CONSUMER-A11Y-20261201-RESULT (2026-12-01T23:16:06.944Z), Actor: Codex. Valid status group and contrast-safe DOM monograms in demo-05-professional/index.html and styles.css. Seven-app final task/layout rerun passes 663 records across three engines and six widths, with 21 accepted shared scans; targeted rerun passes 84 checks and 45 scans, including 120 link-state measurements. Zero final violations/unresolved findings. Relevant source/unit checks pass; screenshot review records the specific inspected subset. Earlier failed harness/paint results remain historical. Domain records, staged patches and HEAD preserved. Local source only; no deployment or live/device/AT certification.
+
+## CONSUMER-PUBLISH-20261201-PLAN — 2026-12-02T00:12:25.955Z — Codex
+
+User explicitly requests commit/push/merge of all remaining consumer-app fixes once tests and CI pass. Publish the reviewed existing undo/reorder/reload changes in Portfolio, Blog, Business and Links, and the Photo Album, ATS and Community accessibility fixes. Preserve every prior audit entry and source record; no live deployment, schema/data migration, dependency-wide upgrade or redesign. Add bounded source/unit and affected-browser CI to the six repositories that currently lack workflows; preserve Community existing CI and add the same focused acceptance job. Pin shared WCAG/paint helpers to published pagelove/design-system 63aa695a52e38243fe07cb26b48d0ee6e7f95b5a; do not replace the apps approved runtime palettes. Use actual UI/export assertions for settings placement, exact undo/order and single-confirmation reload; test accessible names, directory grouping, solid contrast, keyboard and responsive states. Run local checks, require all final-head hosted checks before each merge, verify tested/published tree equality, and record post-merge status. Keep original failures, raw evidence and explicit device/AT/live scope. Applicability: P02-P06, L01-L03 for four shared clients, E01-E03/E05-E06, R01-R05, D02-D03; native-host privacy/writes, deployment and immutable distribution replacement are outside this Git publication.
+App: community; target pagelove/demo-apps; base 980117a70de847751c8d32c35af3af1e46a0a1a3. Local source, staged and working diffs captured before publication changes. Verification pending.
+
+
+## CONSUMER-PUBLISH-20261201-LOCAL-RESULT — 2026-12-02T00:26:27.147Z — Codex
+
+Plan: CONSUMER-PUBLISH-20261201-PLAN. User authorizes commit/push/merge after tests and CI pass. Publish the previously reviewed app repair with source/unit and three-engine browser acceptance; runtime palettes, domain records, permissions and deployed sites are unchanged. Five dependency-based templates now have validator lockfiles for reproducible npm ci; exact declared dependencies are unchanged. Added the pinned, loopback-only acceptance runner/workflow and README instructions; preserved Community's existing workflow.
+
+Verification for community: 36 task/layout check records, 9 accepted strict accessibility scans and 0 native-link state measurements; Chromium/Firefox/WebKit, six widths, zero failures. Applicable source/unit checks pass. Browser evidence hashes cover served sources; writes are refused, source hashes remain unchanged. Original seven-app repair evidence remains separately dated. Screenshots require recorded review and are not pixel baselines or full WCAG certification. CI and merge remain pending at this commit; exact final-head results and publication identities will be recorded in the ignored verification inventory/report.
+
+Failed setup attempts preserved locally: npm ci without existing lockfiles (resolved by locked validator installation), nonexistent sort selector (resolved through the accessible Sort by control), hidden export disclosure (resolved by opening the actual disclosure). No assertions or incomplete-finding rules were waived.
+
+Changed-file SHA256 (audit excluded from self-hash):
+- `README.md`: `09bfbe291c8d17d9680444e258bc6e850f44a3d85b8c7d89f4c7ba7b050f61fc`
+- `.github/workflows/consumer-acceptance.yml`: `ef8d1350a1181477f051f6ab34d930b75c78c6205c1dad0ef47a397300b916db`
+- `scripts/check-consumer-browser.mjs`: `723e27d3a568ea74931e77f1154a2214c6b8db925b702cb87642d90db793ae18`
+- `demo-05-professional/index.html`: `3f088265b0bebd768cf66bc3ca073744fff7da931a0dfc150a8d68d6b31fb631`
+- `demo-05-professional/styles.css`: `022ccf8185b699e64a78649f66124a8d67ad6cbe0fdc8be3623867f86db3f493`
